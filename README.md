@@ -4,7 +4,7 @@ Finished Windows builds of the Archivolt apps. No sign-in needed. Source code is
 
 ## Install
 
-**[Download the latest Archivolt Create Manager](https://github.com/SpandrelInteractive/archivolt-downloads/releases/tag/manager-v0.1.0-a2)** (`archivolt-create-manager-v0.1.0-a2-windows-x64.zip`).
+**[Download the latest Archivolt Create Manager](https://github.com/SpandrelInteractive/archivolt-downloads/releases/tag/manager-v0.1.0-a3)** (`archivolt-create-manager-v0.1.0-a3-windows-x64.zip`).
 Unzip it and run `archivolt-create-manager.exe`. It installs and updates the apps. It also has an MCP server
 (`archivolt-create-manager mcp`) so Claude Code can install and use the apps.
 
